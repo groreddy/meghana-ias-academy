@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1c38">
+  <meta name="description" content="Explore APPSC and TSPSC/TGPSC exam preparation, courses, practice and resources at Meghana IAS Academy.">
+  <title>APPSC &amp; TSPSC Preparation | Meghana IAS Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #0b1c38;
+      --navy-2: #17345b;
+      --orange: #ff9f1c;
+      --orange-dark: #d97706;
+      --green: #14825d;
+      --ink: #101a2d;
+      --muted: #647084;
+      --line: #dce3ed;
+      --surface: #f3f6fb;
+      --white: #fff;
+      --font: "DM Sans", Arial, sans-serif;
+      --content: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body { margin: 0; color: var(--ink); background: var(--white); font: 15px/1.55 var(--font); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { cursor: pointer; }
+    .container { width: min(var(--content), calc(100% - 40px)); margin-inline: auto; }
+    .topline { padding: 8px 0; background: #07162e; color: #eaf0f8; font-size: 11px; text-align: center; }
+    .topline strong { color: var(--orange); }
+    .site-header { position: sticky; z-index: 20; top: 0; background: var(--navy); color: white; box-shadow: 0 4px 18px rgba(11,28,56,.12); }
+    .nav { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; flex: 0 0 auto; align-items: center; }
+    .brand img { display: block; width: 184px; height: auto; padding: 3px; border-radius: 5px; background: white; }
+    .nav-links { display: flex; align-items: center; gap: clamp(12px, 1.8vw, 23px); margin-left: auto; }
+    .nav-links a { color: #eef3fb; font-size: 12px; font-weight: 600; white-space: nowrap; transition: color .18s ease; }
+    .nav-links a:hover { color: var(--orange); }
+    .button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px; padding: 0 17px; border: 0; border-radius: 8px; background: var(--orange); color: #141b27; font-size: 13px; font-weight: 700; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); background: #ffb13f; }
+    .button--navy { background: var(--navy); color: white; }
+    .button--navy:hover { background: #1b3d69; }
+    .button--outline { border: 1px solid #cbd6e4; background: transparent; color: var(--navy); }
+    .button--outline:hover { background: white; }
+    .nav-cta { min-height: 39px; flex: 0 0 auto; padding-inline: 13px; font-size: 12px; }
+    .menu-toggle { display: none; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(255,255,255,.25); border-radius: 7px; background: transparent; color: white; }
+
+    .hero { overflow: hidden; background: linear-gradient(115deg, #f1f5fb, #f8faff 55%, #eaf1fa); }
+    .hero-grid { display: grid; min-height: 480px; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 48px; padding-block: 48px; }
+    .hero-copy { max-width: 580px; }
+    .eyebrow { color: #9c6100; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin: 14px 0; color: var(--navy); font-size: clamp(36px, 4.7vw, 57px); font-weight: 800; letter-spacing: -.05em; line-height: 1.07; }
+    h2 { color: var(--navy); font-size: clamp(28px, 3.4vw, 39px); font-weight: 800; letter-spacing: -.045em; line-height: 1.15; }
+    .hero-copy > p { max-width: 530px; margin-bottom: 23px; color: #49566b; font-size: clamp(17px, 2vw, 21px); line-height: 1.45; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-bottom: 18px; }
+    .trust-line { display: flex; flex-wrap: wrap; gap: 8px 18px; color: #455168; font-size: 11px; }
+    .trust-line span { color: var(--green); font-weight: 800; }
+    .notice-window { overflow: hidden; max-width: 440px; justify-self: end; padding: 10px; border-radius: 15px; background: linear-gradient(145deg, #12294b, #0b1c38); box-shadow: 0 18px 35px rgba(11,28,56,.18); }
+    .window-dots { display: flex; gap: 6px; padding: 0 1px 9px; }
+    .window-dots i { width: 7px; height: 7px; border-radius: 50%; background: #fc756b; }
+    .window-dots i:nth-child(2) { background: #ffb43d; }
+    .window-dots i:nth-child(3) { background: #34c77b; }
+    .notice-inner { display: grid; gap: 9px; padding: 15px; border-radius: 10px; background: white; }
+    .notice-title-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .notice-heading { margin: 0 0 2px; color: var(--ink); font-size: 15px; font-weight: 800; }
+    .notice-refresh { flex: 0 0 auto; padding: 5px 8px; border: 1px solid #dce3ed; border-radius: 6px; background: white; color: var(--navy); font-size: 10px; font-weight: 700; }
+    .notice-refresh:hover { background: #f3f6fb; }
+    .notice-status { min-height: 14px; margin: 0; color: #687386; font-size: 10px; }
+    .notice-item { display: grid; grid-template-columns: 34px 1fr 16px; align-items: center; gap: 9px; min-height: 62px; padding: 9px 10px; border: 1px solid #e0e5ed; border-radius: 9px; background: #fbfcfe; }
+    a.notice-item:hover { border-color: #b7c5d8; background: #f7faff; }
+    .notice-icon { display: grid; width: 30px; height: 30px; place-items: center; border-radius: 50%; background: #fff0d6; font-size: 15px; }
+    .notice-item strong { display: block; color: #182238; font-size: 11px; line-height: 1.4; }
+    .notice-item small { display: block; color: #687386; font-size: 10px; line-height: 1.4; }
+    .notice-arrow { color: #7b8798; }
+    .notice-foot { margin: 0; color: #687386; font-size: 10px; }
+
+    .benefits { border-bottom: 1px solid var(--line); background: white; }
+    .benefit-grid { display: grid; grid-template-columns: repeat(3, 1fr); padding-block: 21px; }
+    .benefit { display: flex; align-items: center; gap: 12px; padding: 6px 25px; border-right: 1px solid var(--line); }
+    .benefit:first-child { padding-left: 0; }
+    .benefit:last-child { border: 0; }
+    .benefit-icon { display: grid; width: 38px; height: 38px; flex: 0 0 38px; place-items: center; border-radius: 12px; background: #fff3d4; color: #8d6400; font-size: 12px; font-weight: 800; }
+    .benefit strong { display: block; font-size: 12px; }
+    .benefit small { display: block; color: var(--muted); font-size: 10px; }
+    .section { padding-block: 76px; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 27px; }
+    .section-heading h2 { max-width: 620px; margin: 7px 0 0; }
+    .section-heading p { max-width: 420px; margin: 0; color: var(--muted); font-size: 13px; }
+    .exam-section { padding-top: 50px; background: linear-gradient(180deg, #f3f6fb 0 50%, #fff 50%); }
+    .tabs { display: flex; gap: 8px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+    .tab { position: relative; min-height: 43px; padding: 0 15px; border: 0; background: transparent; color: #626d7d; font-weight: 700; }
+    .tab[aria-selected="true"] { color: var(--navy); }
+    .tab[aria-selected="true"]::after { position: absolute; right: 0; bottom: -1px; left: 0; height: 3px; border-radius: 3px; background: var(--orange); content: ""; }
+    .exam-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .exam-card { overflow: hidden; border: 1px solid #dfe5ee; border-radius: 12px; background: white; box-shadow: 0 7px 17px rgba(16,35,65,.07); transition: transform .2s ease, box-shadow .2s ease; }
+    .exam-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(16,35,65,.12); }
+    .exam-card-main { display: flex; min-height: 124px; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 16px; }
+    .exam-card h3 { margin: 2px 0 5px; color: #151d2d; font-size: 18px; letter-spacing: -.03em; }
+    .exam-card p { margin: 0; color: #576174; font-size: 11px; }
+    .exam-art { display: grid; width: 47px; height: 47px; flex: 0 0 47px; place-items: center; border-radius: 14px; background: linear-gradient(145deg, #e5eeff, #fff1d7); font-size: 23px; }
+    .exam-label { color: #7a8494; font-size: 9px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    .exam-links { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid #e6eaf0; }
+    .exam-links a { padding: 9px 3px; color: #263248; font-size: 10px; font-weight: 700; text-align: center; }
+    .exam-links a + a { border-left: 1px solid #e6eaf0; }
+    .exam-links a:hover { background: #fff7e9; color: #a55f00; }
+
+    .hub { background: #f3f6fb; }
+    .resource-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+    .resource-card { display: flex; min-height: 210px; flex-direction: column; align-items: flex-start; padding: 21px; border: 1px solid #dfe5ee; border-radius: 12px; background: white; box-shadow: 0 5px 16px rgba(16,35,65,.045); }
+    .resource-icon { display: grid; width: 45px; height: 45px; margin-bottom: 14px; place-items: center; border-radius: 14px; background: #fff1d8; font-size: 22px; }
+    .resource-card h3 { margin: 0 0 6px; color: #141e32; font-size: 16px; }
+    .resource-card p { margin: 0 0 14px; color: #667185; font-size: 11px; }
+    .text-link { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; padding: 0; border: 0; background: transparent; color: #945900; font-size: 11px; font-weight: 800; }
+    .text-link:hover { color: #6d4200; }
+
+    .catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .course-card { display: flex; min-height: 250px; flex-direction: column; border: 1px solid #dfe5ee; border-radius: 12px; background: white; box-shadow: 0 5px 16px rgba(16,35,65,.045); }
+    .course-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 13px 17px; border-radius: 11px 11px 0 0; background: var(--navy); color: white; }
+    .course-head strong { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+    .course-head span { padding: 3px 7px; border-radius: 15px; background: rgba(255,255,255,.13); color: #ffe0aa; font-size: 9px; font-weight: 700; }
+    .course-body { display: flex; flex: 1; flex-direction: column; padding: 18px; }
+    .course-body h3 { margin: 0 0 8px; color: var(--navy); font-size: 17px; line-height: 1.3; }
+    .course-body p { margin: 0 0 14px; color: var(--muted); font-size: 11px; }
+    .course-points { display: grid; gap: 5px; margin: 0 0 17px; padding: 0; color: #46546b; font-size: 10px; list-style: none; }
+    .course-points li::before { margin-right: 7px; color: var(--green); content: "✓"; font-weight: 800; }
+    .course-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+    .course-actions .button { min-height: 36px; padding-inline: 11px; font-size: 10px; }
+
+    .approach { position: relative; overflow: hidden; background: var(--navy); color: white; }
+    .approach .eyebrow { color: var(--orange); }
+    .approach h2 { max-width: 620px; margin: 8px 0 13px; color: white; }
+    .approach .section-heading p { color: #c5d3e2; }
+    .approach-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+    .approach-item { min-height: 168px; padding: 20px; border: 1px solid rgba(255,159,28,.24); border-radius: 12px; background: rgba(255,255,255,.045); }
+    .approach-number { color: var(--orange); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .approach-item h3 { margin: 13px 0 6px; color: white; font-size: 14px; }
+    .approach-item p { margin: 0; color: #c5d3e2; font-size: 11px; }
+
+    .practice { background: #f3f6fb; }
+    .quiz-box { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: white; box-shadow: 0 7px 22px rgba(16,35,65,.06); }
+    .quiz-header { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 18px 22px; background: var(--navy); color: white; }
+    .quiz-header h3 { margin: 0; font-size: 17px; }
+    .quiz-header p { margin: 3px 0 0; color: #c8d3e3; font-size: 10px; }
+    .quiz-body { padding: 22px; }
+    .question { padding: 17px 0; border-bottom: 1px solid #e8edf3; }
+    .question:first-child { padding-top: 0; }
+    .question:last-of-type { border-bottom: 0; }
+    .question p { margin: 0 0 10px; color: var(--navy); font-size: 13px; font-weight: 800; }
+    .answer-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .answer-option { min-height: 38px; padding: 8px 10px; border: 1px solid #dce3ed; border-radius: 7px; background: white; color: #435068; font-size: 11px; text-align: left; }
+    .answer-option:hover { border-color: #9eacbf; background: #f8fafc; }
+    .answer-option[aria-pressed="true"] { border-color: var(--navy); background: #edf3fa; color: var(--navy); font-weight: 800; }
+    .answer-option.correct { border-color: #35a878; background: #e9f8f1; color: #176745; }
+    .answer-option.incorrect { border-color: #d97b7b; background: #fff0f0; color: #8e2525; }
+    .quiz-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 17px; }
+    .quiz-status { min-height: 20px; margin: 0; color: var(--muted); font-size: 11px; }
+    .quiz-explanation { margin: 9px 0 0; color: #38644f; font-size: 10px; }
+
+    .enquiry { background: linear-gradient(115deg, #eef4fa, #f8faff); }
+    .enquiry-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: clamp(30px, 6vw, 75px); }
+    .enquiry-copy h2 { margin: 10px 0; }
+    .enquiry-copy p { max-width: 390px; color: var(--muted); font-size: 13px; }
+    .enquiry-points { display: grid; gap: 8px; color: #435068; font-size: 11px; }
+    .enquiry-points span::before { margin-right: 8px; color: var(--green); content: "✓"; font-weight: 800; }
+    .enquiry-form { display: grid; gap: 12px; padding: 23px; border: 1px solid #dfe6ef; border-radius: 13px; background: white; box-shadow: 0 12px 32px rgba(11,28,56,.08); }
+    .enquiry-form h3 { margin: 0; color: var(--navy); font-size: 18px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-field { display: grid; gap: 5px; }
+    .form-field label { color: #364258; font-size: 11px; font-weight: 700; }
+    .form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 42px; padding: 9px 11px; border: 1px solid #d7dfeb; border-radius: 7px; background: white; color: var(--ink); font-size: 12px; }
+    .form-field textarea { min-height: 76px; resize: vertical; }
+    .form-note, .form-status { margin: 0; color: #687386; font-size: 10px; }
+    .form-status { color: #9b2025; font-weight: 700; }
+    .footer { padding: 35px 0 22px; background: #07162e; color: #dfe7f2; }
+    .footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 30px; padding-bottom: 23px; }
+    .footer-logo { display: inline-block; width: 195px; padding: 3px; border-radius: 4px; background: white; }
+    .footer p { max-width: 330px; margin: 12px 0 0; color: #aebbd0; font-size: 10px; }
+    .footer h3 { margin: 2px 0 10px; color: white; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; }
+    .footer-links { display: grid; gap: 7px; color: #c4cfde; font-size: 10px; }
+    .footer-links a:hover { color: var(--orange); }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.13); color: #99a8bd; font-size: 10px; }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 980px) {
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: 11px; }
+      .nav-cta { padding-inline: 10px; font-size: 10px; }
+      .hero-grid { gap: 25px; }
+      .exam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .approach-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .container { width: min(var(--content), calc(100% - 32px)); }
+      .nav { min-height: 64px; }
+      .brand img { width: 166px; }
+      .menu-toggle { display: grid; }
+      .nav-cta { display: none; }
+      .nav-links { position: absolute; top: 100%; right: 0; left: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 15px; border-top: 1px solid rgba(255,255,255,.13); background: var(--navy); }
+      .nav-links.is-open { display: flex; }
+      .nav-links a { min-height: 42px; padding: 11px 3px; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 13px; }
+      .hero-grid { grid-template-columns: 1fr 1fr; gap: 20px; padding-block: 35px; }
+      .notice-inner { padding: 11px; }
+      .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 580px) {
+      .container { width: min(var(--content), calc(100% - 30px)); }
+      .topline { font-size: 10px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 24px; padding-block: 33px; }
+      .hero-copy > p { font-size: 17px; }
+      .notice-window { width: 100%; justify-self: stretch; }
+      .benefit-grid { grid-template-columns: 1fr; gap: 10px; padding-block: 15px; }
+      .benefit, .benefit:first-child { padding: 6px 0; border-right: 0; }
+      .section { padding-block: 55px; }
+      .section-heading { align-items: flex-start; flex-direction: column; gap: 7px; }
+      .section-heading p { font-size: 12px; }
+      .exam-grid, .resource-grid, .catalog-grid, .approach-grid { grid-template-columns: 1fr; }
+      .exam-card-main { min-height: 98px; }
+      .resource-card { min-height: 175px; }
+      .answer-options { grid-template-columns: 1fr; }
+      .quiz-header { align-items: flex-start; flex-direction: column; }
+      .quiz-body { padding: 17px; }
+      .enquiry-grid { grid-template-columns: 1fr; gap: 20px; }
+      .form-row { grid-template-columns: 1fr; }
+      .enquiry-form { padding: 18px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid > :first-child { grid-column: 1 / -1; }
+      .footer-bottom { flex-direction: column; }
+    }
+    @media (max-width: 360px) {
+      .hero-actions .button { width: 100%; }
+      .tab { padding-inline: 10px; font-size: 12px; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-grid > :first-child { grid-column: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Meghana IAS Academy home">
+        <img src="meghana-ias-logo.png" alt="Meghana IAS Academy">
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#top">Home</a>
+        <a href="#exams">APPSC &amp; TSPSC</a>
+        <a href="#courses">Courses</a>
+        <a href="#practice">Practice</a>
+        <a href="#resources">Resources</a>
+        <a href="#enquiry">Enquiry</a>
+      </div>
+      <a class="button nav-cta" href="#enquiry">Ask about a course <span aria-hidden="true">→</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Focused preparation for state services</span>
+          <h1>Prepare for APPSC &amp; TSPSC with a clear plan.</h1>
+          <p>Explore state-specific learning, exam-group guidance, practice resources and mentoring for your civil services journey.</p>
+          <div class="hero-actions">
+            <a class="button" href="#exams">Explore exam groups <span aria-hidden="true">→</span></a>
+            <a class="button button--outline" href="#enquiry">Make an enquiry</a>
+          </div>
+          <div class="trust-line"><span>✓</span> APPSC learning paths <span>✓</span> TSPSC / TGPSC learning paths <span>✓</span> Practice-led preparation</div>
+        </div>
+        <aside class="notice-window" aria-label="Exam preparation updates">
+          <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="notice-inner">
+            <div class="notice-title-row"><h2 class="notice-heading">Preparation Update Board</h2><button class="notice-refresh" id="refresh-updates" type="button">Refresh</button></div>
+            <p class="notice-status" id="updates-status" role="status" aria-live="polite">Loading updates from Excel…</p>
+            <div id="preparation-updates" aria-live="polite"></div>
+            <p class="notice-foot">Always verify current schedules and requirements with the relevant commission.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Academy learning approach">
+      <div class="container benefit-grid">
+        <div class="benefit"><span class="benefit-icon" aria-hidden="true">01</span><div><strong>State-specific learning</strong><small>Build familiarity with AP and Telangana topics.</small></div></div>
+        <div class="benefit"><span class="benefit-icon" aria-hidden="true">02</span><div><strong>Structured preparation</strong><small>Organize your study around the relevant exam.</small></div></div>
+        <div class="benefit"><span class="benefit-icon" aria-hidden="true">03</span><div><strong>Practice and revision</strong><small>Strengthen recall with focused question practice.</small></div></div>
+      </div>
+    </section>
+
+    <section class="exam-section section" id="exams">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Choose your commission</span><h2>Explore exam groups</h2></div>
+          <p>Select APPSC or TSPSC/TGPSC to explore preparation areas. Always use the current official notification for exact posts, eligibility and exam pattern.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Choose a commission">
+          <button class="tab" id="tab-appsc" type="button" role="tab" aria-selected="true" aria-controls="exam-panel" data-board="APPSC">APPSC</button>
+          <button class="tab" id="tab-tspsc" type="button" role="tab" aria-selected="false" aria-controls="exam-panel" data-board="TSPSC">TSPSC / TGPSC</button>
+        </div>
+        <div class="exam-grid" id="exam-panel" role="tabpanel" aria-labelledby="tab-appsc"></div>
+      </div>
+    </section>
+
+    <section class="hub section" id="resources">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Study support</span><h2>Daily Aspirant Hub</h2></div>
+          <p>Explore ways to organize preparation. Ask the academy about available materials and services.</p>
+        </div>
+        <div class="resource-grid">
+          <article class="resource-card"><span class="resource-icon" aria-hidden="true">📰</span><h3>Current Affairs</h3><p>Build a daily news-reading and revision routine for state and national topics.</p><button class="text-link" type="button" data-enquiry="Current affairs support">Ask about current affairs <span aria-hidden="true">→</span></button></article>
+          <article class="resource-card"><span class="resource-icon" aria-hidden="true">📑</span><h3>Syllabus &amp; Study Plans</h3><p>Use the latest commission notification to guide your topic checklist and study plan.</p><button class="text-link" type="button" data-enquiry="Syllabus and study plans">Discuss a study plan <span aria-hidden="true">→</span></button></article>
+          <article class="resource-card"><span class="resource-icon" aria-hidden="true">🔎</span><h3>Previous Year Questions</h3><p>Use previous papers to understand question styles and identify revision priorities.</p><button class="text-link" type="button" data-enquiry="Previous year question practice">Ask about PYQ practice <span aria-hidden="true">→</span></button></article>
+          <article class="resource-card"><span class="resource-icon" aria-hidden="true">✅</span><h3>Daily Practice</h3><p>Short quizzes can help you review concepts and check your understanding.</p><a class="text-link" href="#practice">Try a sample quiz <span aria-hidden="true">→</span></a></article>
+          <article class="resource-card"><span class="resource-icon" aria-hidden="true">🎯</span><h3>Test Series</h3><p>Ask about practice tests and preparation support for your target exam.</p><button class="text-link" type="button" data-enquiry="Test series">Ask about test series <span aria-hidden="true">→</span></button></article>
+          <article class="resource-card"><span class="resource-icon" aria-hidden="true">🧭</span><h3>Mentorship &amp; Guidance</h3><p>Discuss a preparation path that fits your exam goal and current study stage.</p><button class="text-link" type="button" data-enquiry="Mentorship and guidance">Talk to the academy <span aria-hidden="true">→</span></button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Learning paths</span><h2>Courses &amp; preparation programs</h2></div>
+          <p>Course availability, delivery mode and fees can vary. Enquire with the academy for current details.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Filter course programs">
+          <button class="tab course-filter" type="button" aria-selected="true" data-filter="ALL">All programs</button>
+          <button class="tab course-filter" type="button" aria-selected="false" data-filter="APPSC">APPSC</button>
+          <button class="tab course-filter" type="button" aria-selected="false" data-filter="TSPSC">TSPSC / TGPSC</button>
+        </div>
+        <div class="catalog-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+
+    <section class="approach section" id="approach">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">A steady process</span><h2>Make preparation more manageable</h2></div>
+          <p>Build a repeatable routine around the official syllabus and your target exam.</p>
+        </div>
+        <div class="approach-grid">
+          <article class="approach-item"><span class="approach-number">Step 01</span><h3>Know your exam</h3><p>Review the relevant notification and identify the exam stages and requirements.</p></article>
+          <article class="approach-item"><span class="approach-number">Step 02</span><h3>Plan your topics</h3><p>Break the published syllabus into focused study and revision blocks.</p></article>
+          <article class="approach-item"><span class="approach-number">Step 03</span><h3>Practice consistently</h3><p>Use questions and mock practice to check understanding and timing.</p></article>
+          <article class="approach-item"><span class="approach-number">Step 04</span><h3>Review and improve</h3><p>Revisit mistakes, strengthen weaker topics and refine your plan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice section" id="practice">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Sample practice</span><h2>Check your understanding</h2></div>
+          <p>This short sample quiz is for practice only. It is not an official commission test or rank predictor.</p>
+        </div>
+        <div class="quiz-box">
+          <div class="quiz-header"><div><h3>General Studies: 3 sample questions</h3><p>Select one answer for each question, then check your score.</p></div><span aria-hidden="true">📝</span></div>
+          <div class="quiz-body">
+            <div id="quiz-questions"></div>
+            <div class="quiz-controls"><p class="quiz-status" id="quiz-status" role="status" aria-live="polite">Choose an answer for each question.</p><button class="button button--navy" id="submit-quiz" type="button">Check answers</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="enquiry section" id="enquiry">
+      <div class="container enquiry-grid">
+        <div class="enquiry-copy">
+          <span class="eyebrow">Start with a conversation</span>
+          <h2>Build your APPSC or TSPSC preparation plan.</h2>
+          <p>Tell us which exam you are preparing for and what information you need. The enquiry form is ready, but delivery must be connected by the academy.</p>
+          <div class="enquiry-points"><span>Ask about a course or exam group</span><span>Discuss study resources and guidance</span><span>Get current availability and fee details</span></div>
+        </div>
+        <form class="enquiry-form" id="enquiry-form">
+          <h3>Request information</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="enquiry-name">Your name</label><input id="enquiry-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required></div>
+            <div class="form-field"><label for="enquiry-phone">Phone number</label><input id="enquiry-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+() -]{7,20}" placeholder="Your contact number" required></div>
+          </div>
+          <div class="form-field"><label for="enquiry-exam">Exam interest</label><select id="enquiry-exam" name="exam" required><option value="" selected disabled>Choose your exam</option><option value="APPSC">APPSC</option><option value="TSPSC / TGPSC">TSPSC / TGPSC</option><option value="Both">Both APPSC and TSPSC / TGPSC</option></select></div>
+          <div class="form-field"><label for="enquiry-message">What would you like to know? <span>(optional)</span></label><textarea id="enquiry-message" name="message" placeholder="Course, exam group or resource"></textarea></div>
+          <div class="form-row"><button class="button" type="submit">Send enquiry <span aria-hidden="true">→</span></button><p class="form-note">Your details are not sent until an enquiry destination is configured.</p></div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="#top" aria-label="Meghana IAS Academy home"><img class="footer-logo" src="meghana-ias-logo.png" alt="Meghana IAS Academy"></a><p>Preparation support for APPSC and TSPSC/TGPSC aspirants. Confirm current exam information with the relevant commission.</p></div>
+        <div><h3>Explore</h3><div class="footer-links"><a href="#exams">Exam groups</a><a href="#courses">Courses &amp; programs</a><a href="#practice">Sample quiz</a><a href="#resources">Study resources</a></div></div>
+        <div><h3>Get in touch</h3><div class="footer-links"><a href="#enquiry">Course enquiry</a><a href="#enquiry">Mentorship enquiry</a><a href="#enquiry">Resource enquiry</a></div></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> Meghana IAS Academy</span><span>Learn with focus. Prepare with purpose.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const examData = {
+      APPSC: [
+        { group: "Group 1", detail: "Explore preparation for the APPSC Group 1 examination.", icon: "🏛️" },
+        { group: "Group 2", detail: "Explore preparation for the APPSC Group 2 examination.", icon: "📚" },
+        { group: "Group 3 & 4", detail: "Ask about preparation options for Group 3 and Group 4 posts.", icon: "📋" },
+        { group: "Police recruitment", detail: "Ask about state police recruitment exam preparation.", icon: "🛡️" }
+      ],
+      TSPSC: [
+        { group: "Group 1", detail: "Explore preparation for the TSPSC / TGPSC Group 1 examination.", icon: "🏛️" },
+        { group: "Group 2", detail: "Explore preparation for the TSPSC / TGPSC Group 2 examination.", icon: "📚" },
+        { group: "Group 3 & 4", detail: "Ask about preparation options for Group 3 and Group 4 posts.", icon: "📋" },
+        { group: "Police recruitment", detail: "Ask about Telangana police recruitment exam preparation.", icon: "🛡️" }
+      ]
+    };
+
+    const programs = [
+      { board: "APPSC", title: "Group 1 preparation", description: "Discuss a structured plan for the relevant APPSC Group 1 exam stages and syllabus.", points: ["Syllabus-oriented study plan", "Practice and revision support"] },
+      { board: "APPSC", title: "Group 2 preparation", description: "Explore study support and practice options for the APPSC Group 2 examination.", points: ["Topic-wise preparation", "Question practice and revision"] },
+      { board: "APPSC", title: "Groups 3 & 4 preparation", description: "Ask about learning support for APPSC Group 3 and Group 4 recruitment exams.", points: ["Core subject revision", "Exam-focused practice"] },
+      { board: "TSPSC", title: "Group 1 preparation", description: "Discuss a structured plan for the relevant TSPSC / TGPSC Group 1 exam stages and syllabus.", points: ["Syllabus-oriented study plan", "Practice and revision support"] },
+      { board: "TSPSC", title: "Group 2 preparation", description: "Explore study support and practice options for the TSPSC / TGPSC Group 2 examination.", points: ["Topic-wise preparation", "Question practice and revision"] },
+      { board: "TSPSC", title: "Groups 3 & 4 preparation", description: "Ask about learning support for TSPSC / TGPSC Group 3 and Group 4 recruitment exams.", points: ["Core subject revision", "Exam-focused practice"] }
+    ];
+
+    const quiz = [
+      { question: "Which Article of the Constitution provides the right to move the Supreme Court for enforcement of Fundamental Rights?", options: ["Article 14", "Article 19", "Article 32", "Article 44"], answer: 2, explanation: "Article 32 provides the right to move the Supreme Court for enforcement of Fundamental Rights." },
+      { question: "The 73rd Constitutional Amendment is primarily associated with which institutions?", options: ["Municipalities", "Panchayats", "Co-operative societies", "High Courts"], answer: 1, explanation: "The 73rd Constitutional Amendment concerns Panchayati Raj institutions." },
+      { question: "Which is the largest planet in the Solar System?", options: ["Earth", "Mars", "Saturn", "Jupiter"], answer: 3, explanation: "Jupiter is the largest planet in the Solar System." }
+    ];
+
+    let activeBoard = "APPSC";
+    let selectedAnswers = Array(quiz.length).fill(null);
+    let quizChecked = false;
+
+    function renderExamCards() {
+      const panel = document.getElementById("exam-panel");
+      panel.setAttribute("aria-labelledby", activeBoard === "APPSC" ? "tab-appsc" : "tab-tspsc");
+      panel.innerHTML = examData[activeBoard].map((item) => `
+        <article class="exam-card">
+          <div class="exam-card-main">
+            <div><span class="exam-label">${activeBoard === "APPSC" ? "Andhra Pradesh" : "Telangana"}</span><h3>${item.group}</h3><p>${item.detail}</p></div>
+            <span class="exam-art" aria-hidden="true">${item.icon}</span>
+          </div>
+          <div class="exam-links"><a href="#courses" data-filter-link="${activeBoard}">View courses</a><a href="#enquiry" data-enquiry="${activeBoard} ${item.group}">Enquire</a></div>
+        </article>
+      `).join("");
+    }
+
+    function renderPrograms(filter) {
+      const shown = filter === "ALL" ? programs : programs.filter((program) => program.board === filter);
+      document.getElementById("catalog-grid").innerHTML = shown.map((program) => `
+        <article class="course-card">
+          <div class="course-head"><strong>${program.board === "TSPSC" ? "TSPSC / TGPSC" : program.board} · ${program.title}</strong><span>Preparation</span></div>
+          <div class="course-body">
+            <h3>${program.title}</h3>
+            <p>${program.description}</p>
+            <ul class="course-points">${program.points.map((point) => `<li>${point}</li>`).join("")}</ul>
+            <div class="course-actions"><a class="button button--navy" href="#enquiry" data-enquiry="${program.board} ${program.title}">Ask about this program</a></div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderQuiz() {
+      const root = document.getElementById("quiz-questions");
+      root.innerHTML = quiz.map((item, questionIndex) => `
+        <section class="question" aria-labelledby="question-${questionIndex}">
+          <p id="question-${questionIndex}">${questionIndex + 1}. ${item.question}</p>
+          <div class="answer-options">
+            ${item.options.map((option, optionIndex) => {
+              const isSelected = selectedAnswers[questionIndex] === optionIndex;
+              let resultClass = "";
+              if (quizChecked && optionIndex === item.answer) resultClass = " correct";
+              else if (quizChecked && isSelected) resultClass = " incorrect";
+              return `<button class="answer-option${isSelected ? " selected" : ""}${resultClass}" type="button" data-question="${questionIndex}" data-option="${optionIndex}" aria-pressed="${isSelected}" ${quizChecked ? "disabled" : ""}>${option}</button>`;
+            }).join("")}
+          </div>
+          ${quizChecked ? `<p class="quiz-explanation">${item.explanation}</p>` : ""}
+        </section>
+      `).join("");
+      const status = document.getElementById("quiz-status");
+      if (quizChecked) {
+        const score = selectedAnswers.reduce((total, answer, index) => total + (answer === quiz[index].answer ? 1 : 0), 0);
+        status.textContent = `You scored ${score} out of ${quiz.length}. Review the explanations above, then try again.`;
+      } else {
+        const answered = selectedAnswers.filter((answer) => answer !== null).length;
+        status.textContent = `${answered} of ${quiz.length} questions answered.`;
+      }
+      document.getElementById("submit-quiz").textContent = quizChecked ? "Try again" : "Check answers";
+    }
+
+    document.querySelectorAll("[data-board]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        activeBoard = tab.dataset.board;
+        document.querySelectorAll("[data-board]").forEach((item) => item.setAttribute("aria-selected", String(item === tab)));
+        renderExamCards();
+      });
+    });
+
+    document.querySelectorAll(".course-filter").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".course-filter").forEach((item) => item.setAttribute("aria-selected", String(item === tab)));
+        renderPrograms(tab.dataset.filter);
+      });
+    });
+
+    document.getElementById("exam-panel").addEventListener("click", (event) => {
+      const link = event.target.closest("[data-filter-link]");
+      if (link) {
+        const filter = link.dataset.filterLink;
+        document.querySelector(`.course-filter[data-filter="${filter}"]`).click();
+      }
+    });
+
+    document.getElementById("catalog-grid").addEventListener("click", (event) => {
+      const link = event.target.closest("[data-enquiry]");
+      if (link) {
+        document.getElementById("enquiry-exam").value = link.dataset.enquiry.startsWith("TSPSC") ? "TSPSC / TGPSC" : "APPSC";
+        document.getElementById("enquiry-message").value = `I would like to know about ${link.dataset.enquiry}.`;
+      }
+    });
+
+    document.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-enquiry]");
+      if (!button || button.closest("#catalog-grid")) return;
+      const interest = button.dataset.enquiry;
+      if (interest === "APPSC" || interest.startsWith("APPSC ")) document.getElementById("enquiry-exam").value = "APPSC";
+      else if (interest.startsWith("TSPSC")) document.getElementById("enquiry-exam").value = "TSPSC / TGPSC";
+      document.getElementById("enquiry-message").value = `I would like to know about ${interest}.`;
+      if (button.tagName === "BUTTON") document.getElementById("enquiry").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.getElementById("quiz-questions").addEventListener("click", (event) => {
+      const option = event.target.closest("[data-question]");
+      if (!option || quizChecked) return;
+      selectedAnswers[Number(option.dataset.question)] = Number(option.dataset.option);
+      renderQuiz();
+    });
+
+    document.getElementById("submit-quiz").addEventListener("click", () => {
+      if (quizChecked) {
+        selectedAnswers = Array(quiz.length).fill(null);
+        quizChecked = false;
+        renderQuiz();
+        return;
+      }
+      if (selectedAnswers.includes(null)) {
+        document.getElementById("quiz-status").textContent = "Please answer all three questions before checking your score.";
+        return;
+      }
+      quizChecked = true;
+      renderQuiz();
+    });
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+    });
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+      }
+    });
+
+    document.getElementById("enquiry-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      document.getElementById("form-status").textContent = "Your enquiry has not been sent. The academy must connect a WhatsApp number or form service to receive submissions.";
+    });
+
+    async function loadPreparationUpdates() {
+      const status = document.getElementById("updates-status");
+      const container = document.getElementById("preparation-updates");
+      const refreshButton = document.getElementById("refresh-updates");
+      refreshButton.disabled = true;
+      status.textContent = "Loading updates from Excel…";
+
+      try {
+        const response = await fetch("api/preparation-updates.json", { cache: "no-store" });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || "The update service returned an error.");
+        if (!Array.isArray(result.updates)) throw new Error("The update service returned invalid data.");
+
+        container.replaceChildren();
+        result.updates.forEach((update) => {
+          const item = document.createElement(update.link ? "a" : "div");
+          item.className = "notice-item";
+          if (update.link) {
+            item.href = update.link;
+            item.target = "_blank";
+            item.rel = "noopener noreferrer";
+            item.setAttribute("aria-label", `${update.title} (opens in a new tab)`);
+          }
+
+          const icon = document.createElement("span");
+          icon.className = "notice-icon";
+          icon.setAttribute("aria-hidden", "true");
+          icon.textContent = update.icon || "📌";
+
+          const content = document.createElement("div");
+          const title = document.createElement("strong");
+          title.textContent = update.title;
+          const description = document.createElement("small");
+          description.textContent = update.description;
+          content.append(title, description);
+          if (update.category || update.updated) {
+            const metadata = document.createElement("small");
+            metadata.textContent = [update.category, update.updated].filter(Boolean).join(" · ");
+            content.append(metadata);
+          }
+
+          const arrow = document.createElement("span");
+          arrow.className = "notice-arrow";
+          arrow.setAttribute("aria-hidden", "true");
+          arrow.textContent = update.link ? "↗" : "";
+          item.append(icon, content, arrow);
+          container.append(item);
+        });
+        status.textContent = result.updates.length
+          ? `${result.updates.length} update${result.updates.length === 1 ? "" : "s"} loaded from Excel.`
+          : "No active updates found in the Excel workbook.";
+      } catch (error) {
+        console.error("Unable to load the Preparation Update Board.", error);
+        container.replaceChildren();
+        status.textContent = "Could not load Excel updates. Start the site with run_updates_server.bat, then refresh.";
+      } finally {
+        refreshButton.disabled = false;
+      }
+    }
+
+    document.getElementById("refresh-updates").addEventListener("click", loadPreparationUpdates);
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+    renderExamCards();
+    renderPrograms("ALL");
+    renderQuiz();
+    loadPreparationUpdates();
+  </script>
+</body>
+</html>

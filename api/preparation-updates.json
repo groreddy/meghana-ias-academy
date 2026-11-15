@@ -1,0 +1,28 @@
+{
+  "updates": [
+    {
+      "title": "APPSC exam guidance",
+      "description": "Check the latest APPSC commission notification for exam dates, eligibility and updates.",
+      "category": "APPSC",
+      "link": "",
+      "icon": "📢",
+      "updated": ""
+    },
+    {
+      "title": "TSPSC / TGPSC exam guidance",
+      "description": "Check the latest official notification for schedule, eligibility and syllabus details.",
+      "category": "TSPSC / TGPSC",
+      "link": "",
+      "icon": "🗂",
+      "updated": ""
+    },
+    {
+      "title": "Preparation and practice",
+      "description": "Explore exam-focused practice, revision and learning resources from the academy.",
+      "category": "Academy",
+      "link": "",
+      "icon": "📝",
+      "updated": ""
+    }
+  ]
+}
