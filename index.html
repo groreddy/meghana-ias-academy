@@ -285,7 +285,7 @@
           <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
           <div class="notice-inner">
             <div class="notice-title-row"><h2 class="notice-heading">Preparation Update Board</h2><button class="notice-refresh" id="refresh-updates" type="button">Refresh</button></div>
-            <p class="notice-status" id="updates-status" role="status" aria-live="polite">Loading updates from Excel…</p>
+            <p class="notice-status" id="updates-status" role="status" aria-live="polite">Loading preparation updates…</p>
             <div id="preparation-updates" aria-live="polite"></div>
             <p class="notice-foot">Always verify current schedules and requirements with the relevant commission.</p>
           </div>
@@ -592,7 +592,7 @@
       const container = document.getElementById("preparation-updates");
       const refreshButton = document.getElementById("refresh-updates");
       refreshButton.disabled = true;
-      status.textContent = "Loading updates from Excel…";
+      status.textContent = "Loading preparation updates…";
 
       try {
         const response = await fetch("api/preparation-updates.json", { cache: "no-store" });
@@ -636,8 +636,8 @@
           container.append(item);
         });
         status.textContent = result.updates.length
-          ? `${result.updates.length} update${result.updates.length === 1 ? "" : "s"} loaded from Excel.`
-          : "No active updates found in the Excel workbook.";
+          ? `${result.updates.length} preparation update${result.updates.length === 1 ? "" : "s"} loaded.`
+          : "No preparation updates are available.";
       } catch (error) {
         console.error("Unable to load the Preparation Update Board.", error);
         container.replaceChildren();
